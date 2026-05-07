@@ -1,1 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+/* Include calcite, core API and SDK component CSS */
+@import "@esri/calcite-components/main.css";
+@import "@arcgis/map-components/main.css";
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+app-root{
+    position: relative;
+}
+
+app-locator{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
